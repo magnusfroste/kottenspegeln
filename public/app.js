@@ -224,7 +224,6 @@
       setTimeout(function () { ljud(880, 0.16, "sine"); }, 120);
       sAg("Rätt! Nu blev bilden likadan på båda sidor.");
       kottenByt("firar");
-      spar("round_done", Math.round(100 * S.svarRätt / RUNDA));
       setTimeout(function () {
         if (S.item >= RUNDA) rundaKlar();
         else { nyUppgift(); kottenByt("glad"); }
@@ -255,7 +254,7 @@
       S.svarRätt + " av " + RUNDA + " rätt. " + S.stjärnor + " stjärnor totalt." +
       (stegUpp ? " Nu blir det svårare!" : ""),
       "En runda till →", function () {
-        if (stegUpp) { S.niva++; spar("level", S.niva); }
+        if (stegUpp) { S.niva++; }
         S.runda++; startaRunda(S.niva);
       }, true);
   }
@@ -313,7 +312,7 @@
     document.getElementById("ljud").addEventListener("click", function () {
       ljudPa = !ljudPa;
       if (!ljudPa && window.__rostStopp) window.__rostStopp();
-      ritaLjudIkon(); spar("sound_off");
+      ritaLjudIkon(); if (!ljudPa) spar("sound_off");
     });
     document.addEventListener("keydown", function (e) {
       if (S.skärm !== "spel") return;
