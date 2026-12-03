@@ -13,5 +13,14 @@ window.__ROST = {
  "Välj den halva som gör bilden spegelvänd.": "1082b3def0",
  "Vilken halva är spegelbilden? Titta noga.": "4f9a08c8ee",
  "Nu är halvorna mycket lika. Vilken är spegelvänd?": "ab0df06fcd",
- "Den som lyser är spegelbilden.": "c7e9ed1f43"
+ "Den som lyser är spegelbilden.": "c7e9ed1f43",
+ "Rundan är klar. 0 av 8 rätt.": "9fd1ecff42",
+ "Rundan är klar. 1 av 8 rätt.": "5a7414c9d5",
+ "Rundan är klar. 2 av 8 rätt.": "5da2171242",
+ "Rundan är klar. 3 av 8 rätt.": "9709640ae3",
+ "Rundan är klar. 4 av 8 rätt.": "531c3ef750",
+ "Rundan är klar. 5 av 8 rätt.": "c40ff45c20",
+ "Rundan är klar. 6 av 8 rätt.": "4828b7c6c4",
+ "Rundan är klar. 7 av 8 rätt.": "e27bf7f9f5",
+ "Rundan är klar. 8 av 8 rätt.": "144e79eee6"
 };
